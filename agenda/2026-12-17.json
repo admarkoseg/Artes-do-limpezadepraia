@@ -1,0 +1,21 @@
+{
+ "data": "2026-12-17",
+ "titulo": "Microlixo",
+ "tipo": "carrossel",
+ "pasta": "2026-12-17_microlixo",
+ "feed": [
+  "microlixo_feed_01.jpg",
+  "microlixo_feed_02.jpg",
+  "microlixo_feed_03.jpg",
+  "microlixo_feed_04.jpg",
+  "microlixo_feed_05.jpg"
+ ],
+ "stories": [
+  "microlixo_stories_01.jpg",
+  "microlixo_stories_02.jpg",
+  "microlixo_stories_03.jpg",
+  "microlixo_stories_04.jpg",
+  "microlixo_stories_05.jpg"
+ ],
+ "legenda": "legenda.txt"
+}

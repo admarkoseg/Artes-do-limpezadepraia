@@ -1,0 +1,25 @@
+{
+ "data": "2026-12-22",
+ "titulo": "5 trocas pra usar menos plástico",
+ "tipo": "carrossel",
+ "pasta": "2026-12-03_5-trocas",
+ "feed": [
+  "trocas_feed_01.jpg",
+  "trocas_feed_02.jpg",
+  "trocas_feed_03.jpg",
+  "trocas_feed_04.jpg",
+  "trocas_feed_05.jpg",
+  "trocas_feed_06.jpg",
+  "trocas_feed_07.jpg"
+ ],
+ "stories": [
+  "trocas_stories_01.jpg",
+  "trocas_stories_02.jpg",
+  "trocas_stories_03.jpg",
+  "trocas_stories_04.jpg",
+  "trocas_stories_05.jpg",
+  "trocas_stories_06.jpg",
+  "trocas_stories_07.jpg"
+ ],
+ "legenda": "legenda.txt"
+}

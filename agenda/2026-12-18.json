@@ -1,0 +1,13 @@
+{
+ "data": "2026-12-18",
+ "titulo": "É amanhã! 51ª edição",
+ "tipo": "imagem",
+ "pasta": "2026-12-18_e-amanha",
+ "feed": [
+  "amanha_feed_01.jpg"
+ ],
+ "stories": [
+  "amanha_stories_01.jpg"
+ ],
+ "legenda": "legenda.txt"
+}

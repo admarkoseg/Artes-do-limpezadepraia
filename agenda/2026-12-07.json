@@ -1,0 +1,25 @@
+{
+ "data": "2026-12-07",
+ "titulo": "Plástico no mar",
+ "tipo": "carrossel",
+ "pasta": "2026-12-07_plastico-no-mar",
+ "feed": [
+  "mar_feed_01.jpg",
+  "mar_feed_02.jpg",
+  "mar_feed_03.jpg",
+  "mar_feed_04.jpg",
+  "mar_feed_05.jpg",
+  "mar_feed_06.jpg",
+  "mar_feed_07.jpg"
+ ],
+ "stories": [
+  "mar_stories_01.jpg",
+  "mar_stories_02.jpg",
+  "mar_stories_03.jpg",
+  "mar_stories_04.jpg",
+  "mar_stories_05.jpg",
+  "mar_stories_06.jpg",
+  "mar_stories_07.jpg"
+ ],
+ "legenda": "legenda.txt"
+}
