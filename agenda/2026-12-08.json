@@ -1,25 +1,10 @@
 {
  "data": "2026-12-08",
- "titulo": "Praia consciente: 5 atitudes",
- "tipo": "carrossel",
- "pasta": "2026-12-08_praia-consciente",
- "feed": [
-  "verao_feed_01.jpg",
-  "verao_feed_02.jpg",
-  "verao_feed_03.jpg",
-  "verao_feed_04.jpg",
-  "verao_feed_05.jpg",
-  "verao_feed_06.jpg",
-  "verao_feed_07.jpg"
- ],
- "stories": [
-  "verao_stories_01.jpg",
-  "verao_stories_02.jpg",
-  "verao_stories_03.jpg",
-  "verao_stories_04.jpg",
-  "verao_stories_05.jpg",
-  "verao_stories_06.jpg",
-  "verao_stories_07.jpg"
- ],
- "legenda": "legenda.txt"
+ "titulo": "Reels narrado (Rodrigo): praia consciente, 5 atitudes",
+ "tipo": "reel",
+ "pasta": "2026-12-08_reel-praia-consciente-rodrigo",
+ "video": "reel.mp4",
+ "capa": "capa.jpg",
+ "legenda": "legenda.txt",
+ "stories_video": true
 }
